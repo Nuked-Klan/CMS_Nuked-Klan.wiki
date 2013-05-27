@@ -19,7 +19,7 @@ Le dépôt officiel comprends des branches permanentes ainsi que des branches se
 
 ### Les branches semi-permanentes :
 
-* **version_features_nom** : Branche contenant uniquement un module, une fonctionnalité, un patch nommé "nom".
+* **version_feature_nom** : Branche contenant uniquement un module, une fonctionnalité, un patch nommé "nom".
 
 _Les branches semi-permanentes, servent uniquement à proposer le développement d'un module, d'une fonctionnalité, etc sur le dépôt officiel afin de centraliser et développer à plusieurs sur le dépôt NK._
 
