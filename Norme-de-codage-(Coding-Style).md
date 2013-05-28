@@ -8,6 +8,9 @@ Voici des règles a respecter sur le développement de nk et qui sont de très b
 ## Règles de codage
 ### Formatage des fichiers
 #### Encodage
+
+**RECOMMANDE : Vous pouvez ignorer cette partie si vous utilisez le plugin "EditorConfig" disponible à cette adresse : [editorconfig.org](http://editorconfig.org)**
+
 * Etre stocké comme du texte ASCII;
 * Utiliser le jeux de caractères UTF-8;
 
@@ -27,6 +30,8 @@ Voici des règles a respecter sur le développement de nk et qui sont de très b
 * Il ne doit y avoir qu'un seul retour à la ligne après la fermeture du tag PHP ?>.
 
 #### Indentation
+
+**RECOMMANDE : Vous pouvez ignorer cette partie si vous utilisez le plugin "EditorConfig" disponible à cette adresse : [editorconfig.org](http://editorconfig.org)**
 
 * Tabulations remplacés par 4 espaces;
 
