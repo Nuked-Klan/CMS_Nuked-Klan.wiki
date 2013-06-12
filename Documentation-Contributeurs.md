@@ -73,5 +73,14 @@ Si vous préférez l'utilisation d'une interface graphique à la ligne de comman
 
 Une fois le logiciel ouvert cliquer sur le bouton de "clone" en haut a gauche
 
+![NO IMAGE : sourcetree_clone_button.png](http://images.samoth.fr/github/sourcetree_clone_button.png)
 
+Une fenêtre de configuration du clone s'ouvre remplissez-la comme sur l'image
+
+![NO IMAGE : sourcetree_clone_config.png](http://images.samoth.fr/github/sourcetree_clone_config.png)
+
+**Configuration du clone :**
+* Source Path / URL : Saisissez ici l'url de votre fork
+* Destination Path  : Saisissez le dossier local dans lequel vous voulez cloner votre fork
+* Name              : Saisissez le nom de votre clone (pré-rempli automatiquement)
 
