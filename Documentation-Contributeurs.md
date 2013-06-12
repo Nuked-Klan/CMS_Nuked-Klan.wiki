@@ -37,7 +37,7 @@ Ces branches ne peuvent être créer que par des administrateurs, de ce fait pou
 
 Rendez-vous sur la page du dépôt officiel de Nuked-klan :
 
-[https://github.com/Nuked-Klan/CMS_Nuked-Klan]https://github.com/Nuked-Klan/CMS_Nuked-Klan)
+[https://github.com/Nuked-Klan/CMS_Nuked-Klan](https://github.com/Nuked-Klan/CMS_Nuked-Klan)
 
 ### Etape 2 : 
 
@@ -47,25 +47,31 @@ Cliquer sur le bouton "Fork" en haut à droite de la page (Figure 1).
 
 Après une petite animation, votre fork est désormais créé et disponible dans vos dépôt personnel de votre compte GitHub. La page d'accueil de ce nouveau dépôt vous indique les étapes à suivre pour créer un clone local de votre fork. Nous détaillerons ces démarches dans l'étape suivante.
 
-### Etape 3 :
+Votre fork est désormais disponible à cette adresse :
 
-**INFO :** Ici on considère que git est déjà configuré sur votre machine. 
+https://github.com/nom_de_compte/CMS_Nuked-Klan
+
+### Etape 3 :
 
 #### Création du clone
 
-##### GitHub For Windows
-
-##### PowerShell (Windows)
-
-    # On se place dans le dossier de son choix, ici on utilisera Mes Documents\Github\
-    > cd "%USERPROFILE%\Mes Documents\Github\"
-    # Vous cloner ensuite votre dépôt
-    > git clone https://github.com/Votre_nom/nk1.8.git
-
 ##### Console (Linux)
+
+**INFO :** Nous considérons ici que git est déjà configuré sur votre machine. 
 
     # On se place dans le dossier de son choix, ici on utilisera /home/Votre_nom/Github
     $ cd /home/Votre_nom/Github
     # Vous cloner ensuite votre dépôt
     $ git clone https://github.com/Votre_nom/nk1.8.git
+
+
+##### SourceTree (Windows/Mac)
+
+Si vous préférez l'utilisation d'une interface graphique à la ligne de commande, nous vous recommandons fortement le logigiel [SourceTree](http://www.sourcetreeapp.com/). Ce dernier est relativement simple d'utilisation mais permet également d'effectuer des tâches plus complexes assez simplement.
+
+**INFO :** Nous considérons ici que vous avez installé SourceTree
+
+Une fois le logiciel ouvert cliquer sur le bouton de "clone" en haut a gauche
+
+
 
