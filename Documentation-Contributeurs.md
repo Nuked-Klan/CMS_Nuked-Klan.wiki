@@ -11,11 +11,11 @@ Le dépôt officiel comprends des branches permanentes ainsi que des branches se
 * **master**   : Branche contenant les versions stables et disponibles au téléchargement.
 * **fix**     : Branche contenant uniquement les corrections de bugs/failles de sécurité des versions stables.
 * **develop_1.x** : Branche contenant la version 1.x actuellement en développement.
-* **bugs**    : Branche contenant uniquement les corrections de bugs de la version 1.x en développement
+* **bugs_1.x**    : Branche contenant uniquement les corrections de bugs de la version 1.x en développement
 * **develop_2.x** : Branche contenant la version 2.x actuellement en développement.
-* **bugs**    : Branche contenant uniquement les corrections de bugs de la version 2.x en développement
+* **bugs_2.x**    : Branche contenant uniquement les corrections de bugs de la version 2.x en développement
 * **develop_SPx** : Branche contenant la version SPx actuellement en développement.
-* **bugs**    : Branche contenant uniquement les corrections de bugs de la version SPx en développement
+* **bugs_SPx**    : Branche contenant uniquement les corrections de bugs de la version SPx en développement
 
 ### Les branches semi-permanentes :
 
@@ -37,13 +37,13 @@ Ces branches ne peuvent être créer que par des administrateurs, de ce fait pou
 
 Rendez-vous sur la page du dépôt officiel de Nuked-klan :
 
-[https://github.com/Nuked-Klan/nk1.8](https://github.com/Nuked-Klan/nk1.8)
+[https://github.com/Nuked-Klan/CMS_Nuked-Klan]https://github.com/Nuked-Klan/CMS_Nuked-Klan)
 
 ### Etape 2 : 
 
 Cliquer sur le bouton "Fork" en haut à droite de la page (Figure 1).
 
-![NO IMAGE : figure1.png](http://images.samoth.fr/github/nk/figure1.png)
+![NO IMAGE : figure1.png](https://github-images.s3.amazonaws.com/help/Bootcamp-Fork.png)
 
 Après une petite animation, votre fork est désormais créé et disponible dans vos dépôt personnel de votre compte GitHub. La page d'accueil de ce nouveau dépôt vous indique les étapes à suivre pour créer un clone local de votre fork. Nous détaillerons ces démarches dans l'étape suivante.
 
