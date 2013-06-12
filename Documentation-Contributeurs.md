@@ -62,7 +62,7 @@ https://github.com/nom_de_compte/CMS_Nuked-Klan
     # On se place dans le dossier de son choix, ici on utilisera /home/Votre_nom/Github
     $ cd /home/Votre_nom/Github
     # Vous cloner ensuite votre dépôt
-    $ git clone https://github.com/Votre_nom/nk1.8.git
+    $ git clone https://github.com/Votre_nom/CMS_Nuked-Klan.git
 
 
 ##### SourceTree (Windows/Mac)
@@ -83,4 +83,12 @@ Une fenêtre de configuration du clone s'ouvre remplissez-la comme sur l'image
 * Source Path / URL : Saisissez ici l'url de votre fork
 * Destination Path  : Saisissez le dossier local dans lequel vous voulez cloner votre fork
 * Name              : Saisissez le nom de votre clone (pré-rempli automatiquement)
+
+Enfin cliquer sur clone pour démarrer votre clonage
+
+![NO IMAGE : sourcetree_clone_progress.png](http://images.samoth.fr/github/sourcetree_clone_progress.png)
+
+Une fois le clonage terminé, vous obtenez ceci : 
+
+![NO IMAGE : sourcetree_clone_complete.png](http://images.samoth.fr/github/sourcetree_clone_complete.png)
 
