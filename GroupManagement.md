@@ -95,7 +95,7 @@ if($hasAdminAccess === true){
 devient 
 
 ```
-if(nkAccessAdmin(module){
+if(nkAccessAdmin('module')){
     // code à executer
 }
 ```
