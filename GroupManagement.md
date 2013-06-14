@@ -1,6 +1,6 @@
 Voici une petite description de l'utilisation des groupes pour les développeurs
 
-```php
+```
 // Renvoi true si l'utilisateur a accès à l'admin passée en paramètre
 // Sinon renvoi false
 function nkAccessAdmin($module) {
@@ -84,7 +84,7 @@ De ce fait il est préférable d'inclure l'appel à la function directement dans
 
 Exemple : 
 
-```php
+```
 $hasAdminAccess = nkAccessAdmin(Module);
 
 if($hasAdminAccess === true){
@@ -94,7 +94,7 @@ if($hasAdminAccess === true){
 
 devient 
 
-```php
+```
 if(nkAccessAdmin(module){
     // code à executer
 }
