@@ -1,7 +1,7 @@
 Voici une petite description de l'utilisation des groupes pour les développeurs
 
-```
-// Renvoi true si l'utilisateur a accès à l'admin passée en paramètre
+``` ruby
+// Renvoi true si user a accès à la page admin passée en paramètre
 // Sinon renvoi false
 function nkAccessAdmin($module) {
     if(array_key_exists('accessAdmin', $GLOBALS['user'])){
@@ -17,7 +17,7 @@ function nkAccessAdmin($module) {
     return false;
 }
 
-// Renvoi true si l'utilisateur a accès au module passé en paramètre
+// Renvoi true si user a accès au module passé en paramètre
 // Sinon renvoi false
 function nkAccessModule($module) {
     if(array_key_exists('accessMods', $GLOBALS['user'])){
@@ -33,7 +33,7 @@ function nkAccessModule($module) {
     return false;
 }
 
-// Renvoi true si l'utilisateur à au moins un accès admin
+// Renvoi true si user à au moins un accès admin
 // Sinon renvoi false
 function nkHasAdmin(){
     if(array_key_exists('accessMods', $GLOBALS['user'])){
@@ -50,7 +50,7 @@ function nkHasAdmin(){
     return false;
 }
 
-// Renvoi true si l'utilisateur est un membre ou un admin
+// Renvoi true si user est un membre ou un admin
 // Sinon renvoi false
 function nkHasMember(){
     if(array_key_exists('userType', $GLOBALS['user']) && is_array($GLOBALS['user']['userType'])){
@@ -67,7 +67,7 @@ function nkHasMember(){
     return false;
 }
 
-// Renvoi true si l'utilisateur est non-enregistré
+// Renvoi true si user est non-enregistré
 // Sinon renvoi false
 function nkHasVisitor(){
     if(!array_key_exists('userType', $GLOBALS['user'])){
