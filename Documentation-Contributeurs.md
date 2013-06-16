@@ -67,7 +67,7 @@ https://github.com/nom_de_compte/CMS_Nuked-Klan
 
 ##### SourceTree (Windows/Mac)
 
-Si vous préférez l'utilisation d'une interface graphique à la ligne de commande, nous vous recommandons fortement le logigiel [SourceTree](http://www.sourcetreeapp.com/). Ce dernier est relativement simple d'utilisation mais permet également d'effectuer des tâches plus complexes assez simplement.
+Si vous préférez l'utilisation d'une interface graphique à la ligne de commande, nous vous recommandons fortement le logiciel [SourceTree](http://www.sourcetreeapp.com/). Ce dernier est relativement simple d'utilisation mais permet également d'effectuer des tâches plus complexes assez simplement.
 
 **INFO :** Nous considérons ici que vous avez installé SourceTree
 
