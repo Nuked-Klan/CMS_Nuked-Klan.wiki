@@ -1,5 +1,3 @@
-# Documentation Contributeur Nuked-Klan
-
 Cette documentation a pour but de mettre en place des règles spécifiques pour les contributions au code du CMS Nuked-klan. Il est important de bien respecter les différents points suivants afin d'assurer la validation de votre travail. En effet, tout commit ou pull-request ne respectant pas ces critères sera purement et simplement supprimé.
 
 ## 1. Présentation de l'organisation du Dépot Officiel NK
