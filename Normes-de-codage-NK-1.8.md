@@ -10,9 +10,11 @@
 
 ### 2.1 Fichiers
 
-### 2.2 Lignes
+### 2.2 Encodage
 
-### 2.3 Indentation
+### 2.3 Lignes
+
+### 2.4 Indentation
 
 ## 3. Code 
 
