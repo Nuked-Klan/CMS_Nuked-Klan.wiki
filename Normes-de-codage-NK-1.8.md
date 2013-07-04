@@ -14,8 +14,6 @@
 
 ### 2.3 Indetation
 
-### 2.4 Mots Clés True/False/Null
-
 ## 3. Code 
 
 ### 3.1 Variables
@@ -27,6 +25,8 @@
 ### 3.4 Fonctions
 
 ### 3.5 Inclusions
+
+### 3.6 Mots Clés True/False/Null
 
 ## 4. Documentation
 
