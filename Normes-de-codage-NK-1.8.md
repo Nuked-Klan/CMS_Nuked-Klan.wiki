@@ -12,7 +12,7 @@
 
 ### 2.2 Lignes
 
-### 2.3 Indetation
+### 2.3 Indentation
 
 ## 3. Code 
 
