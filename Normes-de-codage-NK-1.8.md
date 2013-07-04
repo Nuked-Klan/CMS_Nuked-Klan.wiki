@@ -94,6 +94,34 @@ define('_maxNombreTeams', 5);
 // Bonne pratique
 define('MAX_NB_TEAMS', 5);
 ```
+* Toutes les constantes doivent être préfixées par le mot clé "NK" pour le core et par le nom du module pour les modules.
+```php
+<?php
+// Constante du core
+define('NK_NICKNAME', 'Pseudo');
+// Constante du module Forum
+define('FORUM_TOPICS', 'Sujets');
+```
+
+Les constantes doivent être classées par fonctions d'un module ou par fonctions du core. Elles doivent également être séparées par des commentaires sur plusieurs lignes décrivant la fonction.
+```php
+<?php
+#####################################
+# Forum - main()
+#####################################
+define('NAVHOME','Accueil');
+define('NAVNEWS','News');
+define('NAVFORUM','Forum');
+define('NAVDOWNLOAD','Téléchargements');
+define('NAVTEAM','Team');
+#####################################
+# Forum - viewForum()
+#####################################
+define('NEW_TOPIC','Nouveau message');
+define('REPLY','Répondre');
+define('LAST_THREAD','Sujet précédent');
+define('NEXT_THREAD','Sujet suivant');
+```
 
 ### 3.3. Conditions
 
