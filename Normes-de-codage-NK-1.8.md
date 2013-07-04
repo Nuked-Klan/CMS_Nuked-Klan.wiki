@@ -204,11 +204,33 @@ else {
 }
 ```
 
+#### switch, case
+```php
+<?php
+<?php
+switch ($expr) {
+    case 0:
+        echo 'Résultat 1';
+        break;
+    case 1:
+        echo 'Résultat 2';
+        break;
+    case 2:
+        echo 'Résultat 3';
+        break;
+    default:
+        echo 'Résultat par défaut';
+        break;
+}
+```
+
 ### 3.4. Fonctions
 
 ### 3.5. Inclusions
 
 ### 3.6. Mots Clés True/False/Null
+
+### 3.7. Requêtes SQL
 
 ## 4. Documentation
 
