@@ -16,10 +16,35 @@
 Les fichiers JS et CSS des modules doivent **OBLIGATOIREMENT** avoir le nom du module dans lequel ils se trouvent.
 > Exemple : Dans le module Forum, les fichiers seront Forum.js et Forum.css
 
+* Tous les fichiers PHP doivent commencer par la balise ouvrante de php :
+`<?php`
+
+* Tous les fichiers doivent se terminer par une ligne vierge
+
+* Tous les nouveaux fichiers ou les fichiers recodés "façon" 1.8 doivent contenir cette entête :
+```php
+<?php
+/**
+ * {Nom du fichier}
+ *
+ * {Description}
+ *
+ * @version 1.8
+ * @link http://www.nuked-klan.org Clan Management System for Gamers
+ * @license http://opensource.org/licenses/gpl-license.php GNU Public License
+ * @copyright 2001-2013 Nuked-Klan (Registred Trademark)
+ */
+
+defined('INDEX_CHECK') or die ("You can't run this file alone.");
+```
+NB. : Une page 404 devra remplacer ce message d'erreur peu esthétique.
 
 ### 2.2. Encodage
+Tous les fichiers du CMS doivent être enregistré en **Latin1 (ISO 8859-1)**
 
 ### 2.3. Lignes
+* Les fins de lignes doivent être de type UNIX (LF)
+* Les lignes vides ne doivent pas contenir d'espaces ou de tabulations
 
 ### 2.4. Indentation
 
