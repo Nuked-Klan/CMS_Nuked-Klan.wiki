@@ -45,6 +45,33 @@ Tous les fichiers du CMS doivent être enregistré en **Latin1 (ISO 8859-1)**
 ### 2.3. Lignes
 * Les fins de lignes doivent être de type UNIX (LF)
 * Les lignes vides ne doivent pas contenir d'espaces ou de tabulations
+* Les lignes trop longues doivent être coupées en plusieurs segments
+```php
+<?php
+// Mauvaise pratique
+if ($nuked['nk_status'] == 'closed' && (nkHasVisitor() || !nkAccessAdmin('Admin')) && $_REQUEST['op'] != 'login_screen' && $_REQUEST['op'] != 'login_message' && $_REQUEST['op'] != 'login') {
+    // code ...
+}
+// Bonne pratique
+if ($nuked['nk_status'] == 'closed'
+    && (nkHasVisitor() || !nkAccessAdmin('Admin'))
+    && $_REQUEST['op'] != 'login_screen'
+    && $_REQUEST['op'] != 'login_message'
+    && $_REQUEST['op'] != 'login') {
+        // code ...
+}
+```
+
+* Toutes les requêtes SQL doivent être écrites sur plusieurs en utilisant une ligne par élément de la requête
+```php
+// Mauvaise pratique
+$dbsForumCat = 'SELECT id, nom FROM '.FORUM_CAT_TABLE.' ORDER BY ordre, nom WHERE id = "'.$var.'" ';
+// Bonne pratique
+$dbsForumCat = 'SELECT id, nom 
+                FROM '.FORUM_CAT_TABLE.' 
+                ORDER BY ordre, nom'
+                WHERE id = "'.$var.'" ';
+```
 
 ### 2.4. Indentation
 Les tabulations sont remplacées par **4** espaces
