@@ -84,6 +84,15 @@ $maVariable = true;
 $test       = 5;
 ```
 
+* Toutes les variables de type string doivent être déclarées avec des simples guillements (quotes)
+```php
+<?php
+// Mauvaise pratique
+$foo = "bar";
+// Bonne pratique
+$foo        = 'bar';
+```
+
 ### 3.2. Constantes
 
 * Toutes les constantes doivent être déclarées en **MAJUSCULES** et les mots doivent être séparés par des underscore
@@ -103,7 +112,7 @@ define('NK_NICKNAME', 'Pseudo');
 define('FORUM_TOPICS', 'Sujets');
 ```
 
-Les constantes doivent être classées par fonctions d'un module ou par fonctions du core. Elles doivent également être séparées par des commentaires sur plusieurs lignes décrivant la fonction.
+* Les constantes doivent être classées par fonctions d'un module ou par fonctions du core. Elles doivent également être séparées par des commentaires sur plusieurs lignes décrivant la fonction.
 ```php
 <?php
 #####################################
