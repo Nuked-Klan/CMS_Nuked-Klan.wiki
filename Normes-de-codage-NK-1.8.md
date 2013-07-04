@@ -55,6 +55,36 @@ L'indentation à utiliser pour les fonctions et les conditions est décrite plus
 
 ### 3.1. Variables
 
+* Toutes les variables doivent être nommées en **ANGLAIS**, leur nom  doit être explicite sans pour autant être extrêmement long.
+```php
+<?php
+// Variable contenant le nombre de Teams
+
+// Mauvaise pratique
+$count = 5;
+// Bonne pratique
+$nbTeams = 5;
+```
+* Toutes les variables doivent être nommées en respectant la norme lowerCamelCase
+* Toutes les variables doivent être déclarées avec un espace de chaque côté de l'opérateur
+```php
+<?php
+$foo = 'bar';
+```
+**Exception :**
+Si plusieurs variables sont déclarées à la suite, les opérateurs doivent être alignés.
+```php
+<?php
+// Mauvaise pratique
+$foo = 'bar';
+$maVariable = true;
+$test = 5;
+// Bonne pratique
+$foo        = 'bar';
+$maVariable = true;
+$test       = 5;
+```
+
 ### 3.2. Constantes
 
 ### 3.3. Conditions
