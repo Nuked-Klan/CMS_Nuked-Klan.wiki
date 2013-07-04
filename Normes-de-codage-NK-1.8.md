@@ -134,14 +134,23 @@ define('NEXT_THREAD','Sujet suivant');
 
 ### 3.3. Conditions
 
-Toutes les conditions doivent contenir des espaces comme l'exemple suivant : 
+Les conditions de type ternaires sont **INTERDITES** exception faite des ternaires qui n'ont qu'un seul niveau et qu'une seule condition et si la condition est entre parenthèses.
+
+```php
+<?php
+// INTERDIT
+$modEnabled = ($_REQUEST['file'] != 'Admin' && $_REQUEST['file'] != '404' && $_REQUEST['page'] != 'Admin' && (isset($_REQUEST['nuked_nude']) && $_REQUEST['nuked_nude'] != 'Admin')) ? nkIsModEnabled($_REQUEST['file']) : $modEnabled = true;
+// Autorisé
+$user = (session === true) ? secure() : array(); 
+```
+
+Toutes les conditions doivent contenir des espaces comme l'exemple suivant et chaque opérateur doit être mis à la ligne : 
 ```php
 <?php
 // Mauvaise pratique
 if($expr1){
     // code ...
-}
-else{
+}else{
     // code ...
 }
 // Bonne pratique
