@@ -9,6 +9,13 @@
 ## 2. General
 
 ### 2.1. Fichiers
+* Les fichiers PHP doivent être nommés en respectant la norme lowerCamelCase.
+* Les fichiers relatifs au core du CMS doivent être préfixé de mot "nk".
+
+**Exception :**
+Les fichiers JS et CSS des modules doivent **OBLIGATOIREMENT** avoir le nom du module dans lequel ils se trouvent.
+> Exemple : Dans le module Forum, les fichiers seront Forum.js et Forum.css
+
 
 ### 2.2. Encodage
 
