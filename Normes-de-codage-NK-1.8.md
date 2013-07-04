@@ -435,7 +435,6 @@ $dbsForum = "SELECT id, titre AS title, auteur AS author,
              WHERE id = ".$_CLEAN['id']." ";
 $dbeForum = mysql_query($dbsForum);
 ```
-
 ## 4. Sécurisation des variables
 
 ## 5. Documentation
