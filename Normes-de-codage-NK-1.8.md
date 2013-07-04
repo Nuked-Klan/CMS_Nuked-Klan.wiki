@@ -315,8 +315,47 @@ foobar($val1,$val2,$val3);
 fooBar($val1, $val2, $val3);
 ```
 
+NB. : Le typage de paramètre n'est pas autorisé! Les paramètres devront être vérifié et sécurisé dans la fonction.
 
+#### 3.4.1 Les fonctions dans les modules
 
+Les fonctions de formulaire anciennement appelée add_??? et edit_??? doivent désormais être une seule et même fonction et doivent se nommer : 
+```php
+<?php
+/* Pour le module User*/
+// Mauvais pratique
+function add_user(){
+    // code ...
+}
+
+function edit_user(){
+    // code ...
+}
+// Bonne pratique
+function formUser(id = null){
+    // Cette fonction permet l'ajout et l'édition
+    // code ...
+}
+```
+
+Les fonctions de formulaire anciennement appelée send_??? et modif_??? doivent désormais être une seule et même fonction et doivent se nommer : 
+```php
+<?php
+/* Pour le module User*/
+// Mauvais pratique
+function send_user(){
+    // code ...
+}
+
+function modif_user(){
+    // code ...
+}
+// Bonne pratique
+function sendUser(id = null){
+    // Cette fonction permet la validation des formulaires d'ajout et d'édition
+    // code ...
+}
+```
 
 ### 3.5. Inclusions
 
