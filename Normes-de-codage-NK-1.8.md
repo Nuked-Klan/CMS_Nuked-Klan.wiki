@@ -134,6 +134,25 @@ define('NEXT_THREAD','Sujet suivant');
 
 ### 3.3. Conditions
 
+Toutes les conditions doivent contenir des espaces comme l'exemple suivant : 
+```php
+<?php
+// Mauvaise pratique
+if($expr1){
+    // code ...
+}
+else{
+    // code ...
+}
+// Bonne pratique
+if ($expr1) {
+    // code ...
+}
+else {
+    // code ...
+}
+```
+
 #### if / else if / else
 ```php
 <?php
