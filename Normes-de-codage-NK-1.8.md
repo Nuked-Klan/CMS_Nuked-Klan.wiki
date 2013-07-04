@@ -223,7 +223,18 @@ switch ($expr) {
 }
 ```
 
-#### 3.3.3. For
+#### 3.3.3. Try, catch
+```php
+<?php
+try {
+    // code ...
+} 
+catch (FirstExceptionType $e) {
+    // code ...
+} 
+```
+
+#### 3.3.4. For
 ```php
 <?php
 for ($i = 0; $i < 10; $i++) {
@@ -246,7 +257,7 @@ for ($i = 0; $i < $sizeArray; $i++) {
 }
 ```
 
-#### 3.3.4. Foreach
+#### 3.3.5. Foreach
 ```php
 <?php
 // Foreach sans index
@@ -257,6 +268,23 @@ foreach ($array as $value) {
 foreach ($array as $key => $value) {
     // code ...
 } 
+```
+
+#### 3.3.6. While
+```php
+<?php
+while ($test !== false) {
+    // code ...
+} 
+```
+
+#### 3.3.7. Do while
+```php
+<?php
+do {
+    // code ...
+}
+while ($test !== false);
 ```
 
 ### 3.4. Fonctions
