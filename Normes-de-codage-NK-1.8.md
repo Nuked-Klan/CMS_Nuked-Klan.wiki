@@ -64,6 +64,7 @@ if ($nuked['nk_status'] == 'closed'
 
 * Toutes les requêtes SQL doivent être écrites sur plusieurs en utilisant une ligne par élément de la requête
 ```php
+<?php
 // Mauvaise pratique
 $dbsForumCat = 'SELECT id, nom FROM '.FORUM_CAT_TABLE.' ORDER BY ordre, nom WHERE id = "'.$var.'" ';
 // Bonne pratique
