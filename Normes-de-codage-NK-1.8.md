@@ -190,7 +190,7 @@ else {
 }
 ```
 
-#### if / else if / else
+#### 3.3.1. If / else if / else
 ```php
 <?php
 if ($expr1) {
@@ -204,7 +204,7 @@ else {
 }
 ```
 
-#### switch, case
+#### 3.3.2. Switch, case
 ```php
 <?php
 switch ($expr) {
@@ -223,7 +223,7 @@ switch ($expr) {
 }
 ```
 
-#### For
+#### 3.3.3. For
 ```php
 <?php
 for ($i = 0; $i < 10; $i++) {
@@ -234,6 +234,7 @@ for ($i = 0; $i < 10; $i++) {
 **IMPORTANT :**
 Dans le cas d'une boucle sur un tableau, ne pas utilisé de fonctions dans le for.
 ```php
+<?php
 // Mauvaise pratique
 for ($i = 0; $i < count($myArray); $i++) {
     // code ...
@@ -243,6 +244,19 @@ $sizeArray = count($myArray);
 for ($i = 0; $i < $sizeArray; $i++) {
     // code ...
 }
+```
+
+#### 3.3.4. Foreach
+```php
+<?php
+// Foreach sans index
+foreach ($array as $value) {
+    // code ...
+} 
+// Foreach avec index
+foreach ($array as $key => $value) {
+    // code ...
+} 
 ```
 
 ### 3.4. Fonctions
