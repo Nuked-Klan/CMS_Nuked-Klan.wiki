@@ -332,7 +332,7 @@ function edit_user(){
     // code ...
 }
 // Bonne pratique
-function formUser(id = null){
+function formUser($id = null){
     // Cette fonction permet l'ajout et l'édition
     // code ...
 }
@@ -351,7 +351,7 @@ function modif_user(){
     // code ...
 }
 // Bonne pratique
-function sendUser(id = null){
+function sendUser($id = null){
     // Cette fonction permet la validation des formulaires d'ajout et d'édition
     // code ...
 }
@@ -359,7 +359,45 @@ function sendUser(id = null){
 
 ### 3.5. Inclusions
 
+PHP permet d’inclure des fichiers avec quatre instructions distinctes :
+
+* include
+* include_once
+* require
+* require_once
+
+Ces quatre versions correspondent en réalité aux combinaisons de deux variantes :
+
+* require déclenche une erreur et arrête le programme si le fichier inclus n’est pas trouvé. include se contente de provoquer un avertissement.
+* les versions «_once » gèrent les risques d’inclusions multiples. Avec include_once (comme avec require_once), PHP s’assure que chaque fichier n’est inclus qu’une seule et unique fois, même si plusieurs demandes sont faites.
+
+Dans la pratique, on utilisera de préférence les instructions require_once et include_once (sauf besoins spécifiques) car elles présentes le maximum de garanties. 
+Ces quatre instructions ne sont pas des fonctions. Il ne faut donc pas entourer de parenthèses le nom du fichier appelé.
+
+```php
+<?php
+// Mauvaise pratique
+require('conf.inc.php');
+include('nuked.php');
+// Bonne pratique
+require 'conf.inc.php';
+require_once 'conf.inc.php';
+include '/includes/libs/NK_mySql.php';
+include_once '/includes/libs/NK_mySql.php';
+```
 ### 3.6. Mots Clés True/False/Null
+
+Les mots clés doivent être écrits en minuscules :
+
+```php
+<?php
+$foo = true;
+$bar = false;
+
+if ($user !== null) {
+    // code ...
+}
+```
 
 ### 3.7. Requêtes SQL
 
