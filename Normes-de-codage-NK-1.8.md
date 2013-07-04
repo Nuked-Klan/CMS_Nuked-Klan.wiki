@@ -160,7 +160,7 @@ define('LAST_THREAD','Sujet précédent');
 define('NEXT_THREAD','Sujet suivant');
 ```
 
-### 3.3. Conditions
+### 3.3. Conditions et Boucles
 
 Les conditions de type ternaires sont **INTERDITES** exception faite des ternaires qui n'ont qu'un seul niveau et qu'une seule condition et si la condition est entre parenthèses.
 
@@ -207,7 +207,6 @@ else {
 #### switch, case
 ```php
 <?php
-<?php
 switch ($expr) {
     case 0:
         echo 'Résultat 1';
@@ -221,6 +220,28 @@ switch ($expr) {
     default:
         echo 'Résultat par défaut';
         break;
+}
+```
+
+#### For
+```php
+<?php
+for ($i = 0; $i < 10; $i++) {
+    // code ...
+} 
+```
+
+**IMPORTANT :**
+Dans le cas d'une boucle sur un tableau, ne pas utilisé de fonctions dans le for.
+```php
+// Mauvaise pratique
+for ($i = 0; $i < count($myArray); $i++) {
+    // code ...
+}
+// Bonne pratique
+$sizeArray = count($myArray);
+for ($i = 0; $i < $sizeArray; $i++) {
+    // code ...
 }
 ```
 
