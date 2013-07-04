@@ -90,7 +90,7 @@ $test       = 5;
 // Mauvaise pratique
 $foo = "bar";
 // Bonne pratique
-$foo        = 'bar';
+$foo = 'bar';
 ```
 
 ### 3.2. Constantes
@@ -133,6 +133,20 @@ define('NEXT_THREAD','Sujet suivant');
 ```
 
 ### 3.3. Conditions
+
+#### if / else if / else
+```php
+<?php
+if ($expr1) {
+    // if body
+} 
+else if ($expr2) {
+    // else if body
+} 
+else {
+    // else body;
+}
+```
 
 ### 3.4. Fonctions
 
