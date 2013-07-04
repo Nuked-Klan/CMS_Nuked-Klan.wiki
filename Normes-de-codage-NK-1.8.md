@@ -86,6 +86,15 @@ $test       = 5;
 
 ### 3.2. Constantes
 
+* Toutes les constantes doivent être déclarées en **MAJUSCULES** et les mots doivent être séparés par des underscore
+```php
+<?php
+// Mauvaise pratique
+define('_maxNombreTeams', 5);
+// Bonne pratique
+define('MAX_NB_TEAMS', 5);
+```
+
 ### 3.3. Conditions
 
 ### 3.4. Fonctions
