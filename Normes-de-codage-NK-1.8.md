@@ -405,7 +405,8 @@ if ($user !== null) {
 * Tous les mots clés SQL doivent être en **MAJUSCULES**
 * Tous les champs doivent être en **ANGLAIS** (utiliser le système d'alias de SQL si vous ne souhaitez pas modifier la BDD)
 * Chaque segments d'une requête doit être mis à la ligne
-* L'utilisation de la variable global $_REQUEST est **STRICTEMENT** interdite, utilisé la variable $_CLEAN (cf. la partie 4. sur la sécurisation
+* L'utilisation de la variable global $_REQUEST est **STRICTEMENT** interdite, utilisé la variable $_CLEAN (cf. la partie 4. sur la sécurisation)
+* Les requêtes imbriquées doivent être indentées à la ligne et entre parenthèses
 * Pour faciliter la lecture toutes les requêtes doivent être préfixées de la sorte
 
     * $dbs -> pour les select
@@ -418,10 +419,23 @@ if ($user !== null) {
 * L'écriture d'une requête doit respecter la norme suivante :
 ```php
 <?php
+/* Requête normale * /
 // Mauvaise pratique
 $sql = mysql_query("select id, nom from " . FORUM_TABLE . " WHERE id = ".$_REQUEST['id']." "); 
 // Bonne pratique
 $dbsForum = "SELECT id, nom AS name
+             FROM ".FORUM_TABLE."
+             WHERE id = ".$_CLEAN['id']." ";
+$dbeForum = mysql_query($dbsForum);
+
+/* Requête imbriquée * /
+// Mauvaise pratique
+$sql = mysql_query("select id, titre, auteur, (select id from " . USER_TABLE . " WHERE pseudo = auteur) from " . FORUM_MESSAGES_TABLE . " WHERE id = ".$_REQUEST['id']." "); 
+// Bonne pratique
+$dbsForum = "SELECT id, titre AS title, auteur AS author
+                 (SELECT id 
+                  FROM ".USER_TABLE."
+                  WHERE pseudo = author) AS authorId
              FROM ".FORUM_TABLE."
              WHERE id = ".$_CLEAN['id']." ";
 $dbeForum = mysql_query($dbsForum);
