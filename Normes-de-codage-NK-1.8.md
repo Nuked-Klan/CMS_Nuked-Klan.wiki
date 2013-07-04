@@ -58,8 +58,7 @@ L'indentation à utiliser pour les fonctions et les conditions est décrite plus
 * Toutes les variables doivent être nommées en **ANGLAIS**, leur nom  doit être explicite sans pour autant être extrêmement long.
 ```php
 <?php
-// Variable contenant le nombre de Teams
-
+/* Variable contenant le nombre de Teams */
 // Mauvaise pratique
 $count = 5;
 // Bonne pratique
