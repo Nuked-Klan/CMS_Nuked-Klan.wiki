@@ -418,7 +418,7 @@ if ($user !== null) {
 * L'écriture d'une requête doit respecter la norme suivante :
 ```php
 <?php
-// Mauvais pratique
+// Mauvaise pratique
 $sql = mysql_query("select id, nom from " . FORUM_TABLE . " WHERE id = ".$_REQUEST['id']." "); 
 // Bonne pratique
 $dbsForum = "SELECT id, nom AS name
