@@ -9,7 +9,7 @@
 ## 2. General
 
 ### 2.1. Fichiers
-* Les fichiers PHP doivent être nommés en respectant la norme lowerCamelCase.
+* Les fichiers PHP doivent être nommés en respectant la norme **lowerCamelCase**.
 * Les fichiers relatifs au core du CMS doivent être préfixé de mot "nk".
 
 **Exception :**
@@ -92,7 +92,7 @@ $count = 5;
 // Bonne pratique
 $nbTeams = 5;
 ```
-* Toutes les variables doivent être nommées en respectant la norme lowerCamelCase
+* Toutes les variables doivent être nommées en respectant la norme **lowerCamelCase**
 * Toutes les variables doivent être déclarées avec un espace de chaque côté de l'opérateur
 ```php
 <?php
@@ -288,6 +288,35 @@ while ($test !== false);
 ```
 
 ### 3.4. Fonctions
+
+* Toutes les fonctions doivent être nommées en **ANGLAIS**.
+* Toutes les fonctions doivent être nommées en respectant la norme **lowerCamelCase**.
+* Toutes les fonctions doivent être commentées.
+* Toutes les fonctions du core doivent être préfixées du mot "nk"
+* Toutes les fonctions doivent être écrites de cette façon :
+```php
+<?php
+// Mauvaise pratique
+function foobar($arg1=false, $arg2){
+    // code ...
+}
+// Bonne pratique
+function fooBar ($arg1, $arg2 = false) {
+    // code ...
+}
+```
+
+* Toutes les fonctions doivent être appelées de la sorte :
+```php
+<?php
+// Mauvaise pratique
+foobar($val1,$val2,$val3);
+// Bonne pratique
+fooBar($val1, $val2, $val3);
+```
+
+
+
 
 ### 3.5. Inclusions
 
