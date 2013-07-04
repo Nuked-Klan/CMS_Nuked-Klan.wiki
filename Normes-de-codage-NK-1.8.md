@@ -432,7 +432,7 @@ $dbeForum = mysql_query($dbsForum);
 // Mauvaise pratique
 $sql = mysql_query("select id, titre, auteur, (select id from " . USER_TABLE . " WHERE pseudo = auteur) from " . FORUM_MESSAGES_TABLE . " WHERE id = ".$_REQUEST['id']." "); 
 // Bonne pratique
-$dbsForum = "SELECT id, titre AS title, auteur AS author
+$dbsForum = "SELECT id, titre AS title, auteur AS author,
                  (SELECT id 
                   FROM ".USER_TABLE."
                   WHERE pseudo = author) AS authorId
