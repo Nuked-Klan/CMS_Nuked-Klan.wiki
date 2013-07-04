@@ -401,11 +401,38 @@ if ($user !== null) {
 
 ### 3.7. Requêtes SQL
 
-## 4. Documentation
+* Toutes les requêtes SQL doivent être écrites avec des simples guillements (quotes)
+* Tous les mots clés SQL doivent être en **MAJUSCULES**
+* Tous les champs doivent être en **ANGLAIS** (utiliser le système d'alias de SQL si vous ne souhaitez pas modifier la BDD)
+* Chaque segments d'une requête doit être mis à la ligne
+* L'utilisation de la variable global $_REQUEST est **STRICTEMENT** interdite, utilisé la variable $_CLEAN (cf. la partie 4. sur la sécurisation
+* Pour faciliter la lecture toutes les requêtes doivent être préfixées de la sorte
 
-### 4.1. Commentaires en ligne
+    * $dbs -> pour les select
+    * $dbi -> pour les insert
+    * $dbu -> pour les update
+    * $dbd -> pour les delete
+    * $dbe -> pour l'execution (mysql_query)
+    * $dbc -> pour un count (mysql_num_rows)
 
-### 4.2. Commentaires de fonctions
+* L'écriture d'une requête doit respecter la norme suivante :
+```php
+<?php
+// Mauvais pratique
+$sql = mysql_query("select id, nom from " . FORUM_TABLE . " WHERE id = ".$_REQUEST['id']." "); 
+// Bonne pratique
+$dbsForum = "SELECT id, nom AS name
+             FROM ".FORUM_TABLE."
+             WHERE id = ".$_CLEAN['id']." ";
+$dbeForum = mysql_query($dbsForum);
+```
+## 4. Sécurisation des variables
 
-## 5. Processus et actions
+## 5. Documentation
+
+### 5.1. Commentaires en ligne
+
+### 5.2. Commentaires de fonctions
+
+## 6. Processus et actions
 
