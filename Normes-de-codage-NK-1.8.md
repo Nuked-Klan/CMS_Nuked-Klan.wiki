@@ -47,6 +47,9 @@ Tous les fichiers du CMS doivent être enregistré en **Latin1 (ISO 8859-1)**
 * Les lignes vides ne doivent pas contenir d'espaces ou de tabulations
 
 ### 2.4. Indentation
+Les tabulations sont remplacées par **4** espaces
+
+L'indentation à utiliser pour les fonctions et les conditions est décrite plus bas.
 
 ## 3. Code 
 
