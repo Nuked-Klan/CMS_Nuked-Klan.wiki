@@ -282,6 +282,35 @@ do {
 while ($test !== false);
 ```
 
+#### 3.3.8. Conditions et Boucles dans du code HTML (tpl ou partie affichage)
+
+Les conditions et boucles sans accolades sont autorisées et recommandées lorsque qu'elle se situent dans du code HTML
+
+```php
+// Condition if sans accolade
+<div class="nkNickname">
+<?php
+    if(!nkHasVisitor()):
+?>
+    <img src="upload/User/avatar.jpg" alt="" />
+<?php
+    endif;
+?>
+</div>
+
+// Boucle foreach sans accolade
+<ul id="nkMainNav">
+<?php
+    foreach($arrayMenu as $item):
+?>
+        <li><a href="#">Menu</a></li>
+<?php
+    endforeach;
+?>
+</ul>
+```
+
+
 ### 3.4. Fonctions
 
 * Toutes les fonctions doivent être nommées en **ANGLAIS**.
