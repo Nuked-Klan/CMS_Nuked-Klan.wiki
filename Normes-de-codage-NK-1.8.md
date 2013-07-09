@@ -1,7 +1,7 @@
 ## 1. Environnement
 ### 1.1. Editeur
 ### 1.2. Plugin EditorConfig
-### 1.3. Configuration WAMP/LAMP/MAP
+### 1.3. Configuration WAMP/LAMP/MAMP
 ## 2. General
 ### 2.1. Fichiers
 * Les fichiers PHP doivent être nommés en respectant la norme **lowerCamelCase**.
