@@ -168,12 +168,6 @@ $arrayLang = array(
                 'LAST_THREAD' => 'Sujet précédent',
                 'NEXT_THREAD' => 'Sujet suivant'
              );
-
-foreach ($arrayLang as $constant => $translate) {
-    if (!defined(constant($constant))) {
-        define($constant, $translate);
-    }
-}
 ```
 
 ### 3.3. Conditions et Boucles
