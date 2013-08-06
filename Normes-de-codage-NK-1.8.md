@@ -149,22 +149,22 @@ define('FORUM_TOPICS', 'Sujets');
  * @copyright 2001-2013 Nuked-Klan (Registred Trademark)
  */
 
-defined('INDEX_CHECK') or die ('You can\'t run this file alone.');
+defined('INDEX_CHECK') or die ("You can't run this file alone.");
 
 $arrayLang = array(
                  #####################################
                  # Forum - main()
                  #####################################
-                'NAVHOME' => 'Accueil',
-                'NAVNEWS' => 'News',
-                'NAVFORUM' => 'Forum',
+                'NAVHOME'     => 'Accueil',
+                'NAVNEWS'     => 'News',
+                'NAVFORUM'    => 'Forum',
                 'NAVDOWNLOAD' => 'Téléchargements',
-                'NAVTEAM' => 'Team',
+                'NAVTEAM'     => 'Team',
                 #####################################
                 # Forum - viewForum()
                 #####################################
-                'NEW_TOPIC' => 'Nouveau message',
-                'REPLY' => 'Répondre',
+                'NEW_TOPIC'   => 'Nouveau message',
+                'REPLY'       => 'Répondre',
                 'LAST_THREAD' => 'Sujet précédent',
                 'NEXT_THREAD' => 'Sujet suivant'
              );
