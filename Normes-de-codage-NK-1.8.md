@@ -138,21 +138,42 @@ define('FORUM_TOPICS', 'Sujets');
 * Les constantes doivent être classées par fonctions d'un module ou par fonctions du core. Elles doivent également être séparées par des commentaires sur plusieurs lignes décrivant la fonction.
 ```php
 <?php
-#####################################
-# Forum - main()
-#####################################
-define('NAVHOME','Accueil');
-define('NAVNEWS','News');
-define('NAVFORUM','Forum');
-define('NAVDOWNLOAD','Téléchargements');
-define('NAVTEAM','Team');
-#####################################
-# Forum - viewForum()
-#####################################
-define('NEW_TOPIC','Nouveau message');
-define('REPLY','Répondre');
-define('LAST_THREAD','Sujet précédent');
-define('NEXT_THREAD','Sujet suivant');
+/**
+ * french.lang.php
+ *
+ * Global french language constants
+ *
+ * @version 1.8
+ * @link http://www.nuked-klan.org Clan Management System for Gamers
+ * @license http://opensource.org/licenses/gpl-license.php GNU Public License
+ * @copyright 2001-2013 Nuked-Klan (Registred Trademark)
+ */
+
+defined('INDEX_CHECK') or die ('You can\'t run this file alone.');
+
+$arrayLang = array(
+                 #####################################
+                 # Forum - main()
+                 #####################################
+                'NAVHOME' => 'Accueil',
+                'NAVNEWS' => 'News',
+                'NAVFORUM' => 'Forum',
+                'NAVDOWNLOAD' => 'Téléchargements',
+                'NAVTEAM' => 'Team',
+                #####################################
+                # Forum - viewForum()
+                #####################################
+                'NEW_TOPIC' => 'Nouveau message',
+                'REPLY' => 'Répondre',
+                'LAST_THREAD' => 'Sujet précédent',
+                'NEXT_THREAD' => 'Sujet suivant'
+             );
+
+foreach ($arrayLang as $constant => $translate) {
+    if (!defined(constant($constant))) {
+        define($constant, $translate);
+    }
+}
 ```
 
 ### 3.3. Conditions et Boucles
