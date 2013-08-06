@@ -152,22 +152,22 @@ define('FORUM_TOPICS', 'Sujets');
 defined('INDEX_CHECK') or die ("You can't run this file alone.");
 
 $arrayLang = array(
-                 #####################################
-                 # Forum - main()
-                 #####################################
-                'NAVHOME'     => 'Accueil',
-                'NAVNEWS'     => 'News',
-                'NAVFORUM'    => 'Forum',
-                'NAVDOWNLOAD' => 'Téléchargements',
-                'NAVTEAM'     => 'Team',
-                #####################################
-                # Forum - viewForum()
-                #####################################
-                'NEW_TOPIC'   => 'Nouveau message',
-                'REPLY'       => 'Répondre',
-                'LAST_THREAD' => 'Sujet précédent',
-                'NEXT_THREAD' => 'Sujet suivant'
-             );
+    #####################################
+    # Forum - main()
+    #####################################
+    'NAVHOME'     => 'Accueil',
+    'NAVNEWS'     => 'News',
+    'NAVFORUM'    => 'Forum',
+    'NAVDOWNLOAD' => 'Téléchargements',
+    'NAVTEAM'     => 'Team',
+    #####################################
+    # Forum - viewForum()
+    #####################################
+    'NEW_TOPIC'   => 'Nouveau message',
+    'REPLY'       => 'Répondre',
+    'LAST_THREAD' => 'Sujet précédent',
+    'NEXT_THREAD' => 'Sujet suivant'
+ );
 ```
 
 ### 3.3. Conditions et Boucles
