@@ -151,7 +151,7 @@ define('FORUM_TOPICS', 'Sujets');
 
 defined('INDEX_CHECK') or die ("You can't run this file alone.");
 
-$arrayLang = array(
+$arrayModLang = array(
     #####################################
     # Forum - main()
     #####################################
