@@ -135,7 +135,8 @@ define('NK_NICKNAME', 'Pseudo');
 define('FORUM_TOPICS', 'Sujets');
 ```
 
-* Les constantes doivent être classées par fonctions d'un module ou par fonctions du core. Elles doivent également être séparées par des commentaires sur plusieurs lignes décrivant la fonction.
+* Les constantes de langues doivent être classées par fonctions d'un module ou par fonctions du core. Elles doivent également être séparées par des commentaires sur plusieurs lignes décrivant la fonction.
+Elles sont stockées dans un tableau nommé $arrayModLang (OBLIGATOIRE).
 ```php
 <?php
 /**
