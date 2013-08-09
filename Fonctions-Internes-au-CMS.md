@@ -9,10 +9,35 @@ Cette fonction vérifie si l'utilisateur est membre du groupe "Administrateurs" 
 Renvoi un booléen.
 
 Exemple :
-```
+```php
 <?php
-
 if (nkHasGod() === true) {
     // Code uniquement pour les administrateurs suprèmes
+}
+```
+
+#### nkHasMember()
+
+Cette fonction vérifie si l'utilisateur est un utilisateur enregistré.
+Renvoi un booléen.
+
+Exemple :
+```php
+<?php
+if (nkHasMember() === true) {
+    // Code uniquement pour les utilisateurs enregistrés
+}
+```
+
+#### nkHasMember()
+
+Cette fonction vérifie si l'utilisateur est un visiteur (pas de compte).
+Renvoi un booléen.
+
+Exemple :
+```php
+<?php
+if (nkHasVisitor() === true) {
+    // Code uniquement pour les visiteurs
 }
 ```
