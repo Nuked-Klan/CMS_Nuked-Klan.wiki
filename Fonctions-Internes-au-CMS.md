@@ -42,7 +42,7 @@ if (nkHasMember() === true) {
 }
 ```
 
-#### nkHasMember()
+#### nkHasVisitor()
 
 Cette fonction vérifie si l'utilisateur est un visiteur (pas de compte).
 Renvoi un booléen.
@@ -52,5 +52,21 @@ Exemple :
 <?php
 if (nkHasVisitor() === true) {
     // Code uniquement pour les visiteurs
+}
+```
+
+#### nkAccessModule($module)
+
+Cette fonction vérifie si l'utilisateur a accès au module passé en paramètre.
+Renvoi un booléen.
+
+Exemple :
+```php
+<?php
+if (nkAccessModule('Download') === true) {
+    // Code du module Download
+}
+else {
+    // Message d'erreur "Vous n'avez pas accès à cette page"
 }
 ```
