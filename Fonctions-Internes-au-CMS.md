@@ -16,6 +16,19 @@ if (nkHasGod() === true) {
 }
 ```
 
+#### nkHasAdmin()
+
+Cette fonction vérifie si l'utilisateur a au moins un droit d'administration. Elle permet de cibler les utilisateurs de type administrateurs sans distinction des droits
+Renvoi un booléen.
+
+Exemple :
+```php
+<?php
+if (nkHasAdmin() === true) {
+    // Code uniquement pour tous les administrateurs (groupes de bases + groups créés
+}
+```
+
 #### nkHasMember()
 
 Cette fonction vérifie si l'utilisateur est un utilisateur enregistré.
