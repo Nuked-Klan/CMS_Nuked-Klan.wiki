@@ -101,3 +101,13 @@ if (nkIsModEnabled('Comments') === true) {
     // Affichage des commentaires
 }
 ```
+
+#### nkTranslate($fichierLangue)
+
+Cette fonction inclus le fichier de langue passé en paramètre.
+
+Exemple :
+```php
+<?php
+nkTranslate('modules/News/lang/'.$GLOBALS['language'].'.lang.php');
+```
