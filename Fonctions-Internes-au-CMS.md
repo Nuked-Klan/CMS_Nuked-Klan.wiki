@@ -5,7 +5,7 @@ Les fonctions ci-dessous, s'applique uniquement à l'utilisateur qui exécute le
 
 #### nkHasGod()
 
-Cette fonction vérifie si l'utilisateur est membre du groupe "Administrateurs" autrement dit qui a un accès total à tout le CMS.
+Cette fonction vérifie si l'utilisateur est membre du groupe "Administrateurs" autrement dit qu'il a un accès total à tout le CMS.
 Renvoi un booléen.
 
 Exemple :
