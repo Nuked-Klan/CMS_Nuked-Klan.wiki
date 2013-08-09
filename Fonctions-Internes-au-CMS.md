@@ -86,3 +86,17 @@ else {
     // Message d'erreur "Vous n'avez pas accès à cette page"
 }
 ```
+
+### Fonctions générales
+
+#### nkIsModEnabled($module)
+
+Cette fonction vérifie si le module passé en paramètre est activé
+
+Exemple :
+```php
+<?php
+if (nkIsModEnabled('Comments') === true) {
+    // Affichage des commentaires
+}
+```
