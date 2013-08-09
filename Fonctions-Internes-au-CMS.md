@@ -63,8 +63,24 @@ Renvoi un booléen.
 Exemple :
 ```php
 <?php
-if (nkAccessModule('Download') === true) {
-    // Code du module Download
+if (nkAccessModule('News') === true) {
+    // Code du module news
+}
+else {
+    // Message d'erreur "Vous n'avez pas accès à cette page"
+}
+```
+
+#### nkAccessAdmin($module)
+
+Cette fonction vérifie si l'utilisateur a accès à l'administration du module passé en paramètre.
+Renvoi un booléen.
+
+Exemple :
+```php
+<?php
+if (nkAccessAdmin('News') === true) {
+    // Code de l'administration des news
 }
 else {
     // Message d'erreur "Vous n'avez pas accès à cette page"
