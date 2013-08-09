@@ -91,7 +91,8 @@ else {
 
 #### nkIsModEnabled($module)
 
-Cette fonction vérifie si le module passé en paramètre est activé
+Cette fonction vérifie si le module passé en paramètre est activé.
+Renvoi un booléen.
 
 Exemple :
 ```php
