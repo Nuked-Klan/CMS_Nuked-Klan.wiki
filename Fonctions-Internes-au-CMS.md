@@ -1,7 +1,7 @@
 ### Gestion des droits d'accès
 
 **ATTENTION**
-Les fonctions ci-dessous, s'applique uniquement à l'utilisateur qui exécute le script. Elles ne peuvent pas être utilisé sur des utilisateurs issus de la Base de donnée.
+Les fonctions ci-dessous, s'appliquent uniquement à l'utilisateur qui exécute le script. Elles ne peuvent pas être utilisées sur des utilisateurs issus de la Base de donnée.
 
 #### nkHasGod()
 
