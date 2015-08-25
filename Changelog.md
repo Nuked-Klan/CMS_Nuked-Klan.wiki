@@ -1,3 +1,14 @@
+# Changelog 1.7.9.1
+25/08/2015
+Last commit :  7ea52cb
+
+* Some bugfixes and security improvements
+* Add new captcha system
+* New smilies
+
+----------------
+
+
 # Changelog 1.7.9
 _29/11/2012_
 _DERNIER TICKET : 821_
@@ -79,8 +90,4 @@ _DERNIER TICKET : 821_
     [#] Nouveau fichier sql manuel des EXTRAS
 
 
-# Changelog 1.7.9.1
-25/08/2015
-Last commit : 
 
-* Some bugfixes and security improvements
