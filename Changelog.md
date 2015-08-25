@@ -1,14 +1,8 @@
-# Changelog
+# Changelog 1.7.9
+29/11/2012
+DERNIER TICKET : 821
 
---------------------------------------
--- CHANGELOG : NUKED-KLAN 1.7.9	    --
--- 29/11/2012                       --
--- DERNIER TICKET : 821             --
---------------------------------------
-
-------------------------------
--- AJOUT DE FONCTIONALITES --
-------------------------------
+## New functionalities
     [+] News : Ajout d'une variable pour ne récuperer que le timestamp de la date 
     [+] Smiles : Ajout d'un contrôle lors de l'ajout
     [+] Installation : Protection des noms des tables.
@@ -29,9 +23,7 @@
 
 
 
-----------------------------
--- CORRECTIONS DES BOGUES --
-----------------------------
+## Bug fixes
     [/] Correction de fautes d'orthographe
     [/] Correction de traductions
     [/] Installation : Remise en état de la création du dossier session chez Free
@@ -78,19 +70,17 @@
     [/] Search : Correction entité html "&"
     [/] Forum : Remise en état de la fonction redimensionnement
  
--------------------------------------
--- SUPPRESSIONS DE FONCTIONALITES --
--------------------------------------
+## Functionalities deleted
     [-] Update : Suppression des conditions inutiles
 
-------------
--- DIVERS --
-------------
+## Miscellaneous
     [#] Suppression de fichiers inutiles de la librairie html2pdf
     [#] Admin : Nouveau logo NK
     [#] Nouveau fichier sql manuel des EXTRAS
 
 
+# Changelog 1.7.9.1
+25/08/2015
+Last commit : a
 
-
---------------------------------------------------------------------------------------
+## Some bugfixes and security improvements
