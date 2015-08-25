@@ -1,6 +1,6 @@
 # Changelog 1.7.9
-29/11/2012
-DERNIER TICKET : 821
+_29/11/2012_
+_DERNIER TICKET : 821_
 
 ## New functionalities
     [+] News : Ajout d'une variable pour ne récuperer que le timestamp de la date 
@@ -81,6 +81,6 @@ DERNIER TICKET : 821
 
 # Changelog 1.7.9.1
 25/08/2015
-Last commit : a
+Last commit : 
 
-## Some bugfixes and security improvements
+* Some bugfixes and security improvements
