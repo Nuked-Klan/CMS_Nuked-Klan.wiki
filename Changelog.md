@@ -3,6 +3,8 @@
 Last commit :  7ea52cb
 
 * Some bugfixes and security improvements
+* Add new captcha system
+* New smilies
 
 ----------------
 
