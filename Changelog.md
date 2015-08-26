@@ -1,6 +1,6 @@
-# Changelog 1.7.9.1
+# Changelog 1.7.11
 25/08/2015
-Last commit :  7ea52cb
+Last commit :  
 
 * Some bugfixes and security improvements
 
