@@ -1,3 +1,11 @@
+# Changelog 1.7.12
+28/08/2015
+Last commit : 09b44c51c72bc55f05a7902f00822b3c2c3c3258
+
+* Fix bug into log administration
+* Fix bug update from version > 1.7.9
+
+----------------
 # Changelog 1.7.11
 28/08/2015
 Last commit : 2cc6d7012e
