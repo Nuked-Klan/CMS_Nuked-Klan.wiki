@@ -1,3 +1,14 @@
+# Changelog 1.7.13
+18/10/2015
+Last commit : 6a4120bb23d52787083bb8e2c5223b188a22dcc9
+
+* Rewrite installation system
+* Add compatibility PHP 5.4
+* Add new captcha system
+* Fix minor bugs
+
+----------------
+
 # Changelog 1.7.12
 28/08/2015
 Last commit : 09b44c51c72bc55f05a7902f00822b3c2c3c3258
