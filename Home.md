@@ -5,3 +5,6 @@
 [Changelog](https://github.com/Nuked-Klan/CMS_Nuked-Klan/wiki/Changelog)
 
 [Note development](https://github.com/Nuked-Klan/CMS_Nuked-Klan/wiki/Note_development)
+
+[NK Library](https://github.com/Nuked-Klan/CMS_Nuked-Klan/wiki/NK_library)
+
