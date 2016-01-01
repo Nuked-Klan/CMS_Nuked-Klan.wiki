@@ -1,3 +1,19 @@
+# Changelog 1.7.15
+01/01/2016
+Last commit : a01964413350ecb1682aa98b4e665c7c298977ec
+
+* Fix conflicts between code editor and smilies integration
+* Fix for captcha system
+* Implement a repair DB tool for recruit table. Recruit patch and some themes break recruit table, so in order to have to check table NK integrity, this tool has been implemented.
+* Fix bad timezone in update process
+* Some minor bug fixes
+
+# Changelog 1.7.14
+12/11/2015
+Last commit : 6a4120bb23d52787083bb8e2c5223b188a22dcc9
+
+* Fix regarding the last installation / update system
+
 # Changelog 1.7.13
 18/10/2015
 Last commit : 6a4120bb23d52787083bb8e2c5223b188a22dcc9
