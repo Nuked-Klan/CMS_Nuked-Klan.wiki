@@ -26,4 +26,9 @@ Les valeurs par défaut au cas ou les globales serait manquantes sont :
 
 **bgcolor4** => **#999**
 
+La classe css correspondant à la propriété **background** de la globale **$bgcolor** se nomme **nkBgColor**
+
+La classe css correspondant à la propriété **border-color** de la globale **$bgcolor** se nomme **nkBorderColor**
+
+
 
