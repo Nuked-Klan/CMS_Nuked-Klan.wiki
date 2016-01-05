@@ -10,7 +10,6 @@ Les feuilles de style sont inclus dans un ordre bien précis afin de permettre l
 
 **Plugins** -> **Défaut** -> **Module** -> **Templates**
 
-
 ***
 
 ### nkTemplate_setBgColors()
@@ -28,7 +27,10 @@ Les valeurs par défaut au cas ou les globales serait manquantes sont :
 
 La classe css correspondant à la propriété **background** de la globale **$bgcolor** se nomme **nkBgColor**
 
-La classe css correspondant à la propriété **border-color** de la globale **$bgcolor** se nomme **nkBorderColor**
+La classe css correspondant à la propriété **border-color** de la globale **$bgcolor** se nomme **nkBorderColor** (Note : !important est utilisé pour cette déclaration Css)
 
+***
+
+### nkTemplate_setTitle($title, $append = false)
 
 
