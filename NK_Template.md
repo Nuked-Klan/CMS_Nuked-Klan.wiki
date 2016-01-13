@@ -1,4 +1,4 @@
-## nkTemplate_init($module = null)
+### nkTemplate_init($module = null)
 Initialise les données par défaut de la librairie nkTemplate.
 
 Si **$module** n'est pas défini (**null**), il n'y a pas aucun design de page (**none**).
@@ -11,7 +11,7 @@ Si l'interface défini est **backend**, la fonction **nkTemplate_adminInit** est
 
 ***
 
-## nkTemplate_moduleInit($module)
+### nkTemplate_moduleInit($module)
 
 Initialise les fichiers Javascript et les feuilles de styles par défaut pour le frontend du module.
 
@@ -23,7 +23,7 @@ Les feuilles de style sont inclus dans un ordre bien précis afin de permettre l
 
 ***
 
-## nkTemplate_adminInit($module)
+### nkTemplate_adminInit($module)
 
 Initialise les fichiers Javascript et les feuilles de styles par défaut pour le backend du module.
 
@@ -35,7 +35,7 @@ Les feuilles de style sont inclus dans un ordre bien précis afin de permettre l
 
 ***
 
-## nkTemplate_setBgColors()
+### nkTemplate_setBgColors()
 
 Charge le fichier des couleurs du thème et ajoute a la(aux) couleur(s) manquante une valeur par défaut. 
 
@@ -51,91 +51,91 @@ Charge le fichier des couleurs du thème et ajoute a la(aux) couleur(s) manquant
 
 ***
 
-## nkTemplate_loadModuleMedias()
+### nkTemplate_loadModuleMedias()
 
 
 ***
 
-## nkTemplate_setTitle($title, $add = false)
+### nkTemplate_setTitle($title, $add = false)
 
 
 ***
 
-## nkTemplate_getInterface()
+### nkTemplate_getInterface()
 
 
 ***
 
-## nkTemplate_setPageDesign($pageDesign)
+### nkTemplate_setPageDesign($pageDesign)
 
 
 ***
 
-## nkTemplate_getPageDesign()
+### nkTemplate_getPageDesign()
 
 
 ***
 
-## nkTemplate_getTopOfPage()
+### nkTemplate_getTopOfPage()
 
 
 ***
 
-## nkTemplate_getFooterOfPage()
+### nkTemplate_getFooterOfPage()
 
 
 ***
 
-## applyTemplate($path, $data = array())
+### applyTemplate($path, $data = array())
 
 
 ***
 
-## nkTemplate_addCSSFile($file, $media = 'screen', $conditionalComment = false)
+### nkTemplate_addCSSFile($file, $media = 'screen', $conditionalComment = false)
 
 
 ***
 
-## nkTemplate_addCSS($style)
+### nkTemplate_addCSS($style)
 
 
 ***
 
-## nkTemplate_getCSS()
+### nkTemplate_getCSS()
 
 
 ***
 
-## nkTemplate_addJSFile($file, $type = 'normal')
+### nkTemplate_addJSFile($file, $type = 'normal')
 
 
 ***
 
-## nkTemplate_addJS($script, $jsType = 'normal')
+### nkTemplate_addJS($script, $jsType = 'normal')
 
 
 ***
 
-## nkTemplate_getJSFiles($fileType)
+### nkTemplate_getJSFiles($fileType)
 
 
 ***
 
-## nkTemplate_getJS()
+### nkTemplate_getJS()
 
 
 ***
 
-## nkTemplate_append($contentTop)
+### nkTemplate_append($contentTop)
 
 
 ***
 
-## nkTemplate_renderPage($content)
+### nkTemplate_renderPage($content)
 
 ***
 
-## get_blok($side)
+### get_blok($side)
 
 
 
