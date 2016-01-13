@@ -1,4 +1,33 @@
 ### nkTemplate_init($module = null)
+Initialise les données par défaut de la librairie nkTemplate.
+
+Si **$module** n'est pas défini (**null**), il n'y a pas aucun design de page (**none**).
+
+Sinon, par défaut, le design de page complet est utilisé (**fullPage**)
+
+Par défaut, l'interface défini est **frontend**, sauf si le module est **Admin** ou si la page est **admin**, **backend** est utilisé.
+
+Si l'interface défini est **backend**, la fonction **nkTemplate_adminInit** est executé.
+
+***
+
+### nkTemplate_moduleInit($module)
+
+Initialise les fichiers Javascript et les feuilles de styles par défaut du module.
+
+Le paramètre **$module** est le nom du module dont les fichiers Javascript et la feuille de style doivent être inclus.
+
+Les feuilles de style sont inclus dans un ordre bien précis afin de permettre la surcharge des propriétés css :
+
+**Plugins** -> **Défaut** -> **Module** -> **Templates**
+
+***
+
+
+
+
+------------------------------------------------------------------------------------------
+### nkTemplate_init($module = null)
 
 Initialise les fichiers Javascript et les feuilles de styles par défaut.
 
