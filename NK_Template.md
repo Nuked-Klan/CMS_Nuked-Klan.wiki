@@ -39,6 +39,96 @@ Les feuilles de style sont inclus dans un ordre bien précis afin de permettre l
 
 Charge le fichier des couleurs du thème et ajoute a la(aux) couleur(s) manquante une valeur par défaut. 
 
+***
+
+### nkTemplate_loadModuleMedias()
+
+
+***
+
+### nkTemplate_setTitle($title, $add = false)
+
+
+***
+
+### nkTemplate_getInterface()
+
+
+***
+
+### nkTemplate_setPageDesign($pageDesign)
+
+
+***
+
+### nkTemplate_getPageDesign()
+
+
+***
+
+### nkTemplate_getTopOfPage()
+
+
+***
+
+### nkTemplate_getFooterOfPage()
+
+
+***
+
+### applyTemplate($path, $data = array())
+
+
+***
+
+### nkTemplate_addCSSFile($file, $media = 'screen', $conditionalComment = false)
+
+
+***
+
+### nkTemplate_addCSS($style)
+
+
+***
+
+### nkTemplate_getCSS()
+
+
+***
+
+### nkTemplate_addJSFile($file, $type = 'normal')
+
+
+***
+
+### nkTemplate_addJS($script, $jsType = 'normal')
+
+
+***
+
+### nkTemplate_getJSFiles($fileType)
+
+
+***
+
+### nkTemplate_getJS()
+
+
+***
+
+### nkTemplate_append($contentTop)
+
+
+***
+
+### nkTemplate_renderPage($content)
+
+***
+
+### get_blok($side)
+
+
+
 
 
 
