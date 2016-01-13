@@ -27,6 +27,22 @@ Les feuilles de style sont inclus dans un ordre bien précis afin de permettre l
 
 Initialise les fichiers Javascript et les feuilles de styles par défaut pour le backend du module.
 
+Le paramètre **$module** est le nom du module dont les fichiers Javascript et la feuille de style doivent être inclus.
+
+Les feuilles de style sont inclus dans un ordre bien précis afin de permettre la surcharge des propriétés css :
+
+**Templates** -> **Plugins** -> **Module**
+
+***
+
+### nkTemplate_setBgColors()
+
+Charge le fichier des couleurs du thème et ajoute a la(aux) couleur(s) manquante une valeur par défaut. 
+
+
+
+
+
 
 
 
