@@ -13,7 +13,7 @@ Si l'interface défini est **backend**, la fonction **nkTemplate_adminInit** est
 
 ### nkTemplate_moduleInit($module)
 
-Initialise les fichiers Javascript et les feuilles de styles par défaut du module.
+Initialise les fichiers Javascript et les feuilles de styles par défaut pour le frontend du module.
 
 Le paramètre **$module** est le nom du module dont les fichiers Javascript et la feuille de style doivent être inclus.
 
@@ -22,6 +22,11 @@ Les feuilles de style sont inclus dans un ordre bien précis afin de permettre l
 **Plugins** -> **Défaut** -> **Module** -> **Templates**
 
 ***
+
+### nkTemplate_adminInit($module)
+
+Initialise les fichiers Javascript et les feuilles de styles par défaut pour le backend du module.
+
 
 
 
