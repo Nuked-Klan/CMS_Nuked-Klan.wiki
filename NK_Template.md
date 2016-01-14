@@ -1,3 +1,5 @@
+### nkTemplate_init($module)
+
 **Paramètres** :
 
 string _$module_ : Le nom du module courant.
