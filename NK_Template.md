@@ -1,3 +1,6 @@
+[Fonction nkTemplate_init](https://github.com/Nuked-Klan/CMS_Nuked-Klan/wiki/Fonction-nkTemplate_init)
+
+
 ### nkTemplate_init($module = null)
 Initialise les données par défaut de la librairie nkTemplate.
 
