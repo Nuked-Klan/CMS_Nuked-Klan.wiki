@@ -1,16 +1,21 @@
-[Fonction nkTemplate_init](https://github.com/Nuked-Klan/CMS_Nuked-Klan/wiki/Fonction-nkTemplate_init)
+**Paramètres** :
+
+string _$module_ : Le nom du module courant.
 
 
-### nkTemplate_init($module = null)
+**Valeur de retour** : Aucune
+
+***
+
 Initialise les données par défaut de la librairie nkTemplate.
 
-Si **$module** n'est pas défini (**null**), il n'y a pas aucun design de page (**none**).
+Si _$module_ n'est pas défini (_null_), il n'y a pas aucun design de page (_none_).
 
-Sinon, par défaut, le design de page complet est utilisé (**fullPage**)
+Sinon, par défaut, le design de page complet est utilisé (_fullPage_)
 
-Par défaut, l'interface défini est **frontend**, sauf si le module est **Admin** ou si la page est **admin**, **backend** est utilisé.
+Par défaut, l'interface défini est _frontend_, sauf si le module est _Admin_ ou si la page est _admin_, _backend_ est utilisé.
 
-Si l'interface défini est **backend**, la fonction **nkTemplate_adminInit** est executé.
+Si l'interface défini est _backend_, la fonction _nkTemplate_adminInit_ est executé.
 
 ***
 
