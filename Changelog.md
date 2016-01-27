@@ -1,12 +1,15 @@
 # Changelog 1.7.15
-01/01/2016
-Last commit : a01964413350ecb1682aa98b4e665c7c298977ec
+27/01/2016
+Last commit : ed170d8aeceb7fd9ce7900dfa038c208bc487a5d
 
 * Fix conflicts between code editor and smilies integration
 * Fix for captcha system
+* Improve search engine in order to display search link results forum for non visitors
 * Implement a repair DB tool for recruit table. Recruit patch and some themes break recruit table, so in order to have to check table NK integrity, this tool has been implemented.
+* Fix empty vote 
 * Fix bad timezone in update process
-* Some minor bug fixes
+* Fix installation process if password is not the same
+* Some other minor bug fixes
 
 # Changelog 1.7.14
 12/11/2015
